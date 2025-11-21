@@ -1,0 +1,30 @@
+body {
+  background: #6db8cf;  
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  padding: 40px 0;
+}
+
+h1 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.search-input {
+  width: 60%;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: 2px solid #bcd4ff;
+  outline: none;
+  margin-bottom: 40px;
+}
